@@ -12,6 +12,8 @@ jobs:
       - name: Run cloud build
         run: |
           set -eux
+          apt-get update -qq
+          DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends ca-certificates curl
           curl -fsSL --retry 5 -o /tmp/run.sh https://raw.githubusercontent.com/fbgdsgnlv/PanVK-26.3-RC3-FCL/main/ci/run.sh
           bash /tmp/run.sh
 
