@@ -2,9 +2,6 @@ name: Build PanVK v26.3.1 (Android 10 + FCL)
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/build-panvk.yml'
 
 jobs:
   build:
@@ -21,7 +18,7 @@ jobs:
             build-essential meson ninja-build pkg-config bison flex \
             python3 python3-mako python3-packaging python3-yaml \
             clang-21 llvm-21-dev libclang-21-dev libclc-21-dev libllvmspirvlib-21-dev \
-            spirv-tools libspirv-tools-dev glslang-tools \
+            spirv-tools glslang-tools \
             libdrm-dev libexpat1-dev zlib1g-dev libudev-dev \
             libxcb1-dev libx11-dev libx11-xcb-dev libxshmfence-dev \
             libxcb-dri3-dev libxcb-present-dev libxcb-randr0-dev \
